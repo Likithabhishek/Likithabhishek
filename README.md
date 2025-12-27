@@ -1,5 +1,5 @@
 # 💫 About Me:
-i'm working as a system Engineer in one company and learning AWS kubernetes 
+i'm working as a system Engineer in SCSL Pvt.
 
 
 # 💻 Tech Stack:
